@@ -1,268 +1,268 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "channels": {
     "abstractdl": {
       "subscribers": 19000,
       "last_post": "2026-11-29T09:03:33+00:00",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "ai_for_devs": {
       "subscribers": 20000,
-      "last_post": "2026-11-26T07:26:55+00:00",
-      "checked": "2026-11-29",
+      "last_post": "2026-11-30T10:08:54+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "ai_in_dev": {
       "subscribers": 186,
       "last_post": "2026-11-24T13:04:55+00:00",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "ai_in_prod": {
       "subscribers": 64,
       "last_post": "2026-10-29T13:22:42+00:00",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "ai_newz": {
       "subscribers": 98800,
-      "last_post": "2026-11-28T17:29:25+00:00",
-      "checked": "2026-11-29",
+      "last_post": "2026-11-29T18:38:18+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "aiproka4": {
-      "subscribers": 683,
+      "subscribers": 684,
       "last_post": "2026-11-03T19:56:47+00:00",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "alexs_journal": {
       "subscribers": 1120,
       "last_post": "2026-11-27T07:11:01+00:00",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "aostrikov_ai_agents": {
-      "subscribers": 6100,
+      "subscribers": 6110,
       "last_post": "2026-11-28T12:44:14+00:00",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "boris_again": {
       "subscribers": 18000,
-      "last_post": "2026-11-28T21:14:34+00:00",
-      "checked": "2026-11-29",
+      "last_post": "2026-11-30T16:40:52+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "cc_consultant": {
-      "subscribers": 93,
-      "last_post": "2026-11-20T16:40:00+00:00",
-      "checked": "2026-11-29",
+      "subscribers": 95,
+      "last_post": "2026-11-30T11:47:53+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "claude_mania": {
       "subscribers": 1430,
-      "last_post": "2026-11-29T09:29:52+00:00",
-      "checked": "2026-11-29",
+      "last_post": "2026-11-30T16:43:57+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "claudecodeteam": {
-      "subscribers": 2796,
+      "subscribers": 2803,
       "last_post": null,
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": false
     },
     "claudedevolper": {
-      "subscribers": 5890,
-      "last_post": "2026-11-29T13:09:08+00:00",
-      "checked": "2026-11-29",
+      "subscribers": 5900,
+      "last_post": "2026-11-30T13:48:16+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "claudeholics": {
-      "subscribers": 196,
+      "subscribers": 198,
       "last_post": "2026-11-26T12:08:27+00:00",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "codeonvibes": {
-      "subscribers": 1740,
+      "subscribers": 1750,
       "last_post": "2026-11-26T08:38:33+00:00",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "comol_it_does_matter": {
-      "subscribers": 4950,
-      "last_post": "2026-11-29T06:57:01+00:00",
-      "checked": "2026-11-29",
+      "subscribers": 4960,
+      "last_post": "2026-11-30T16:34:31+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "data_secrets": {
       "subscribers": 96900,
-      "last_post": "2026-11-28T16:19:00+00:00",
-      "checked": "2026-11-29",
+      "last_post": "2026-11-30T16:39:59+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "deksden_notes": {
       "subscribers": 3360,
-      "last_post": "2026-11-28T07:43:52+00:00",
-      "checked": "2026-11-29",
+      "last_post": "2026-11-29T22:24:10+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "denissexy": {
       "subscribers": 141000,
-      "last_post": "2026-11-28T10:21:26+00:00",
-      "checked": "2026-11-29",
+      "last_post": "2026-11-30T12:48:38+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "evilfreelancer": {
       "subscribers": 4770,
       "last_post": "2026-11-26T07:49:45+00:00",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "evocoders": {
       "subscribers": 2750,
       "last_post": "2026-11-24T20:00:44+00:00",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "failblog": {
       "subscribers": 17900,
       "last_post": "2026-11-28T14:45:40+00:00",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "gleb_pro_ai": {
       "subscribers": 19100,
-      "last_post": "2026-11-28T19:03:39+00:00",
-      "checked": "2026-11-29",
+      "last_post": "2026-11-30T10:33:53+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "ii_pomogator": {
       "subscribers": 222,
       "last_post": "2026-11-26T09:12:50+00:00",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "llm4dev": {
-      "subscribers": 5340,
+      "subscribers": 5350,
       "last_post": "2026-11-24T11:05:59+00:00",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "llm_under_hood": {
       "subscribers": 30800,
-      "last_post": "2026-11-29T12:17:10+00:00",
-      "checked": "2026-11-29",
+      "last_post": "2026-11-30T11:38:51+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "llmcrew": {
-      "subscribers": 361,
-      "last_post": "2026-11-28T21:28:35+00:00",
-      "checked": "2026-11-29",
+      "subscribers": 368,
+      "last_post": "2026-11-29T20:45:39+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "love_it_hate": {
       "subscribers": 10900,
-      "last_post": "2026-11-28T18:23:17+00:00",
-      "checked": "2026-11-29",
+      "last_post": "2026-11-30T14:49:52+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "neuraldeep": {
-      "subscribers": 20800,
-      "last_post": "2026-11-27T09:17:43+00:00",
-      "checked": "2026-11-29",
+      "subscribers": 20700,
+      "last_post": "2026-11-30T10:52:44+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "neuro_channel": {
-      "subscribers": 12500,
-      "last_post": "2026-11-29T05:26:01+00:00",
-      "checked": "2026-11-29",
+      "subscribers": 12600,
+      "last_post": "2026-11-30T16:57:01+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "nobilix": {
       "subscribers": 16000,
       "last_post": "2026-11-28T20:52:12+00:00",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "partially_unsupervised": {
       "subscribers": 10600,
       "last_post": "2026-11-24T13:53:32+00:00",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "privatekey_ai": {
       "subscribers": 1030,
-      "last_post": "2026-11-29T06:17:26+00:00",
-      "checked": "2026-11-29",
+      "last_post": "2026-11-29T16:34:20+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "privatekey_ai_chat": {
       "subscribers": 64,
       "last_post": null,
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": false
     },
     "prog_ai": {
-      "subscribers": 4880,
-      "last_post": "2026-11-29T12:00:33+00:00",
-      "checked": "2026-11-29",
+      "subscribers": 4890,
+      "last_post": "2026-11-30T15:00:55+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "seeallochnaya": {
       "subscribers": 81800,
-      "last_post": "2026-11-23T14:04:11+00:00",
-      "checked": "2026-11-29",
+      "last_post": "2026-11-30T12:17:55+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "silent_ai_cto": {
       "subscribers": 1170,
       "last_post": "2026-11-17T06:27:01+00:00",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "syabro_notes": {
       "subscribers": 1020,
-      "last_post": "2026-11-29T04:49:56+00:00",
-      "checked": "2026-11-29",
+      "last_post": "2026-11-30T06:49:14+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "techlead_stream": {
       "subscribers": 1050,
-      "last_post": "2026-11-29T12:53:25+00:00",
-      "checked": "2026-11-29",
+      "last_post": "2026-11-22T18:20:06+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "the_ai_architect": {
       "subscribers": 13200,
-      "last_post": "2026-11-27T17:40:29+00:00",
-      "checked": "2026-11-29",
+      "last_post": "2026-11-30T10:43:01+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "tips_ai": {
       "subscribers": 26900,
-      "last_post": "2026-11-27T12:05:56+00:00",
-      "checked": "2026-11-29",
+      "last_post": "2026-11-30T16:41:26+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "tuzov_ai_lab": {
       "subscribers": 4520,
       "last_post": "2026-11-28T16:05:42+00:00",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "v2coder": {
-      "subscribers": 212,
+      "subscribers": 217,
       "last_post": "2026-11-26T20:26:59+00:00",
-      "checked": "2026-11-29",
+      "checked": "2026-11-30",
       "feed_open": true
     },
     "vibecoding_tg": {
-      "subscribers": 83100,
-      "last_post": "2026-11-29T13:43:01+00:00",
-      "checked": "2026-11-29",
+      "subscribers": 83200,
+      "last_post": "2026-11-30T17:01:01+00:00",
+      "checked": "2026-11-30",
       "feed_open": true
     }
   }
