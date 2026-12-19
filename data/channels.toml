@@ -156,6 +156,12 @@ name = "IT Does Matter"
 section = "vibecoding"
 about = "Вайбкодинг в 1С, среды, MCP и ИИ-агенты"
 
+[[channel]]
+handle = "danokhlopkov"
+name = "Dan Okhlopkov - канал"
+section = "vibecoding"
+about = "Заметки автора про ИИ-агентов, вайбкодинг и экосистему Telegram-ботов"
+
 # --- ИИ-агенты и LLM-инженерия ---
 
 [[channel]]
@@ -299,3 +305,8 @@ about = "Чат канала @privatekey_ai: вопросы по настрой�
 handle = "claudecodeteam"
 name = "Claude Code Community"
 about = "Сообщество пользователей Claude Code: вопросы, приёмы, новости"
+
+[[chat]]
+handle = "ohld_chat"
+name = "Dan Okhlopkov - чат"
+about = "Чат канала @danokhlopkov: вопросы по Claude Code, Codex, ИИ-агентам, MCP и скиллам, обмен сетапами"

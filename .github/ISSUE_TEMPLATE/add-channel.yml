@@ -1,5 +1,5 @@
-name: Предложить канал
-description: Добавить русскоязычный Telegram-канал в каталог
+name: Предложить канал или чат
+description: Добавить русскоязычный Telegram-канал или чат в каталог
 title: "Добавить канал: @"
 labels: ["add-channel"]
 body:
@@ -10,7 +10,7 @@ body:
   - type: input
     id: handle
     attributes:
-      label: Хэндл канала
+      label: Хэндл канала или чата
       description: Без @, например `privatekey_ai`
     validations:
       required: true
@@ -24,12 +24,13 @@ body:
         - ИИ-агенты и LLM-инженерия
         - ИИ в процессах разработки
         - Новости ИИ для разработчиков
+        - Чаты
     validations:
       required: true
   - type: input
     id: about
     attributes:
-      label: О чём канал, одной строкой
+      label: О чём канал или чат, одной строкой
       description: Факты без оценок и рекламных оборотов
     validations:
       required: true
@@ -40,8 +41,13 @@ body:
       options:
         - label: Посты на русском
           required: true
-        - label: Последний пост не старше 30 дней, лента t.me/s/<канал> открыта
+        - label: "Канал: последний пост не старше 30 дней, лента t.me/s/<канал> открыта. Чат: вход открыт по ссылке t.me/<чат>"
           required: true
-        - label: Канал авторский: не сетка, не агрегатор и не только воронка в платный продукт
+        - label: "Канал авторский: не сетка, не агрегатор и не только воронка в платный продукт"
           required: true
         - label: Я автор канала или связан с ним (если да, укажите в комментарии)
+  - type: textarea
+    id: comment
+    attributes:
+      label: Комментарий
+      description: Необязательно. Связь с каналом, как устроен вход в чат, что ещё стоит знать
